@@ -1,0 +1,56 @@
+📊 Dashboard contents (Home page)
+
+Quick Stats (Cards at top row)
+
+🧑 Customers Count → total active customers.
+
+📦 Orders Pending → orders not yet completed.
+
+💵 Revenue / Outstanding Payments → (advance - remaining balance).
+
+🧵 Fabric Stock Low → warning if stock < threshold.
+
+Recent Orders (Table or List)
+
+Show latest 5–10 orders with:
+
+Customer name
+
+Order type (shirt, pant, etc.)
+
+Status (pending, completed, delivered)
+
+Delivery date
+
+Fabric Stock Overview
+
+Small table or chart showing current fabrics in stock with their codes and available quantity.
+
+Upcoming Deliveries (Timeline / List)
+
+Orders due in the next 3–5 days.
+
+Helps the tailor prioritize work.
+
+Shortcuts / Quick Actions
+
+➕ Add New Customer
+
+➕ Add New Order
+
+➕ Add Fabric Stock
+
+🔍 Search Customer by diary no.
+
+
+
+Tasks:
+Customer Edit
+Measurements Edit
+Fabrics Create
+Fabrics read
+Fabrics update
+Fabrics delete
+prices CRUD
+Order Crud
+Dashboard
